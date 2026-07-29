@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Networking Tools for Reluctant Networkers — Network Your Way</title>
+<meta name="description" content="Free networking tools for introverts, ambiverts and reluctant networkers in the UK. The DEEP Framework, Right Room Check, networking style quiz and Ripple Style quiz — all free, all built for people who find networking draining.">
+<link rel="canonical" href="https://networkyourway.com/tools">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--primary:#B85462;--primary-deep:#933F4D;--primary-soft:#DDA8B0;--cream:#F5EAE6;--cream-deep:#E8D8D2;--ink:#1F1418;--ink-soft:#5F4A4F;--white:#fff;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:100;background:var(--cream);border-bottom:1px solid var(--cream-deep);transition:box-shadow 0.2s}
+nav.scrolled{box-shadow:0 2px 16px rgba(31,20,24,0.08)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:30px;height:30px;border-radius:50%;background:var(--primary);flex-shrink:0}
+.brand-name{font-family:var(--serif);font-size:16px;font-weight:600;color:var(--ink)}
+.nav-links{display:flex;align-items:center;gap:1.5rem;list-style:none}
+.nav-links a{text-decoration:none;color:var(--ink-soft);font-size:14px;transition:color 0.15s}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a.active{color:var(--primary);font-weight:500}
+.nav-cta{background:var(--ink);color:var(--white) !important;padding:9px 18px;border-radius:100px;font-family:var(--sans);font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap;transition:background 0.15s;display:inline-block}
+.nav-cta:hover{background:var(--primary-deep)}
+.nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.nav-hamburger span{width:22px;height:2px;background:var(--ink);border-radius:2px;display:block}
+.mobile-menu{display:none;position:fixed;inset:60px 0 0 0;background:var(--cream);z-index:99;padding:2rem 1.5rem;flex-direction:column;gap:1.5rem;border-top:1px solid var(--cream-deep)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:18px;color:var(--ink-soft);padding:0.5rem 0;border-bottom:1px solid var(--cream-deep);text-decoration:none}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-menu .mob-cta{background:var(--ink);color:var(--white) !important;padding:14px 24px;border-radius:100px;text-align:center;font-size:16px;font-weight:500;margin-top:0.5rem;border-bottom:none}
+
+.hero{background:var(--primary);padding:64px 1.5rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,0.06);pointer-events:none}
+.hero-inner{max-width:720px;margin:0 auto;position:relative;z-index:1}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--primary-soft);margin-bottom:16px;display:block}
+.hero h1{font-family:var(--serif);font-size:clamp(30px,5vw,50px);font-weight:400;line-height:1.12;color:var(--white);margin-bottom:16px;letter-spacing:-0.02em}
+.hero h1 em{font-style:italic;color:var(--cream)}
+.hero p{font-size:17px;line-height:1.7;color:rgba(245,234,230,0.82)}
+
+.tools-section{padding:72px 1.5rem;background:var(--white)}
+.tools-inner{max-width:960px;margin:0 auto}
+.section-label{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--primary);margin-bottom:12px;display:block}
+h2{font-family:var(--serif);font-size:clamp(24px,3.5vw,36px);font-weight:400;line-height:1.2;margin-bottom:32px;letter-spacing:-0.01em;color:var(--ink)}
+h2 em{font-style:italic;color:var(--primary)}
+
+.tool-card{background:var(--cream);border:1px solid var(--cream-deep);border-radius:20px;padding:36px;margin-bottom:20px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;transition:border-color 0.15s}
+.tool-card:hover{border-color:var(--primary-soft)}
+.tool-card.featured{background:var(--primary);border-color:var(--primary)}
+.tool-tag{font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--primary);margin-bottom:8px;display:block}
+.tool-card.featured .tool-tag{color:var(--primary-soft)}
+.tool-card h3{font-family:var(--serif);font-size:clamp(20px,2.5vw,26px);font-weight:400;color:var(--ink);margin-bottom:10px;line-height:1.25}
+.tool-card.featured h3{color:var(--white)}
+.tool-card p{font-size:15px;color:var(--ink-soft);line-height:1.65;max-width:520px}
+.tool-card.featured p{color:rgba(245,234,230,0.82)}
+.tool-card-action{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.tool-btn{display:inline-block;padding:14px 24px;border-radius:100px;font-family:var(--sans);font-size:14px;font-weight:500;white-space:nowrap;transition:background 0.15s,transform 0.15s;text-decoration:none}
+.tool-btn:hover{transform:scale(1.03)}
+.tool-btn-dark{background:var(--ink);color:var(--white)}
+.tool-btn-dark:hover{background:#000}
+.tool-btn-light{background:var(--white);color:var(--primary);border:1.5px solid var(--primary-soft)}
+.tool-btn-light:hover{background:var(--cream)}
+.tool-btn-ghost{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,0.4)}
+.tool-btn-ghost:hover{border-color:rgba(255,255,255,0.9);background:rgba(255,255,255,0.1)}
+.tool-note{font-size:12px;color:var(--ink-soft);text-align:right}
+.tool-card.featured .tool-note{color:rgba(245,234,230,0.55)}
+
+.session-cta{background:var(--cream);padding:64px 1.5rem;text-align:center}
+.session-cta h2{margin-bottom:12px}
+.session-cta p{font-size:16px;color:var(--ink-soft);margin-bottom:28px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7}
+.session-btn{background:var(--primary);color:var(--white);padding:16px 36px;border-radius:100px;font-family:var(--sans);font-size:16px;font-weight:500;display:inline-block;transition:background 0.15s,transform 0.15s;text-decoration:none}
+.session-btn:hover{background:var(--primary-deep);transform:scale(1.03)}
+.session-note{font-size:13px;color:var(--ink-soft);margin-top:10px}
+
+.site-footer{background:var(--ink);padding:56px 1.5rem 32px;color:rgba(245,234,230,0.5)}
+.footer-inner{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-logo .fmark{width:28px;height:28px;border-radius:50%;background:var(--primary);flex-shrink:0}
+.footer-logo span{font-family:var(--serif);font-size:16px;color:var(--cream)}
+.footer-brand p{font-size:13px;line-height:1.6;max-width:200px}
+.footer-col h4{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,234,230,0.4);margin-bottom:14px;font-weight:500}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:8px}
+.footer-col a{font-size:13px;color:rgba(245,234,230,0.6);text-decoration:none;transition:color 0.15s}
+.footer-col a:hover{color:var(--cream)}
+.footer-bottom{max-width:1000px;margin:0 auto;border-top:1px solid rgba(245,234,230,0.1);padding-top:24px;display:flex;justify-content:space-between;font-size:12px;flex-wrap:wrap;gap:8px}
+.footer-bottom a{color:rgba(245,234,230,0.4);text-decoration:none}
+
+@media(max-width:700px){
+  .nav-links{display:none !important}
+  .nav-hamburger{display:flex !important}
+  .tool-card{grid-template-columns:1fr}
+  .tool-card-action{align-items:flex-start}
+  .tool-note{text-align:left}
+  .footer-inner{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media(max-width:480px){.footer-inner{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><div class="brand-mark"></div><span class="brand-name">Network Your Way</span></a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="tools.html" class="active">Networking tools</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="workshop.html" style="color:var(--primary);font-weight:500">Right Room Sessions</a></li>
+      <li><a class="nav-cta" href="workshop.html">Reserve my free place</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about.html">About</a>
+  <a href="tools.html">Networking tools</a>
+  <a href="blog.html">Blog</a>
+  <a href="workshop.html">Right Room Sessions</a>
+  <a href="workshop.html" class="mob-cta">Reserve my free place</a>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">Network Your Way · Free tools</span>
+    <h1>Networking tools for people<br><em>who find networking draining.</em></h1>
+    <p>Four free frameworks and quizzes — all built for reluctant networkers. Start anywhere. No email required to explore.</p>
+  </div>
+</div>
+
+<section class="tools-section">
+  <div class="tools-inner">
+    <span class="section-label">Start here</span>
+    <h2>The tools.<br><em>All free. All practical.</em></h2>
+
+    <div class="tool-card featured">
+      <div>
+        <span class="tool-tag">Free download · Most popular</span>
+        <h3>The DEEP Framework</h3>
+        <p>Stop networking wide and shallow. The DEEP Framework — Decide, Engage, Explore, Part — gives you a method for having one real conversation per event instead of twenty forgettable ones. One page. Takes two minutes to read. Use it before your next event.</p>
+      </div>
+      <div class="tool-card-action">
+        <a class="tool-btn tool-btn-ghost" href="index.html">Get the free download →</a>
+        <span class="tool-note">Instant. No wait.</span>
+      </div>
+    </div>
+
+    <div class="tool-card">
+      <div>
+        <span class="tool-tag">Free framework</span>
+        <h3>The Right Room Check</h3>
+        <p>Four questions to ask before you RSVP to anything. People, Purpose, Energy, Return. Two minutes now saves hours of wrong-room exhaustion. The filter you'll use before every event for the rest of your career.</p>
+      </div>
+      <div class="tool-card-action">
+        <a class="tool-btn tool-btn-dark" href="right-room-check.html">Get the framework →</a>
+        <span class="tool-note">Free · One page</span>
+      </div>
+    </div>
+
+    <div class="tool-card">
+      <div>
+        <span class="tool-tag">Free quiz · 10 questions</span>
+        <h3>What's your networking style?</h3>
+        <p>Find out exactly where networking is costing you most — and the one shift that changes everything. 10 honest questions across the six stages: Before, Choosing, Arriving, During, After, Converting. Instant result, no waiting.</p>
+      </div>
+      <div class="tool-card-action">
+        <a class="tool-btn tool-btn-dark" href="whats-your-networking-style.html">Take the quiz →</a>
+        <span class="tool-note">3 minutes · Instant result</span>
+      </div>
+    </div>
+
+    <div class="tool-card">
+      <div>
+        <span class="tool-tag">Free quiz · 5 styles</span>
+        <h3>What's your Ripple Style?</h3>
+        <p>Find out how you naturally create impact in a room — and how to use it without draining yourself. Five distinct styles, each with a different way of connecting. Which one are you?</p>
+      </div>
+      <div class="tool-card-action">
+        <a class="tool-btn tool-btn-dark" href="ripple-style-quiz.html">Find your style →</a>
+        <span class="tool-note">5 minutes · Instant result</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="session-cta">
+  <div style="max-width:600px;margin:0 auto">
+    <span class="section-label" style="display:block;text-align:center">Ready for the live session?</span>
+    <h2>Bring your real question.<br><em>Leave with your next step.</em></h2>
+    <p>The Right Room Sessions are a free monthly 45-minute live session where reluctant networkers get their actual situation worked through — not a webinar, not a tips talk. A real conversation.</p>
+    <a class="session-btn" href="workshop.html">Find out more →</a>
+    <p class="session-note">Free · Online · Monthly · Max 20 places</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo"><div class="fmark"></div><span>Network Your Way</span></div>
+      <p>Walk in with a plan. Walk out with something real. Built by a brain that finds networking draining.</p>
+    </div>
+    <div class="footer-col"><h4>Explore</h4><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Becs</a></li>
+      <li><a href="work-with-me.html">Work with me</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Networking tools</h4><ul>
+      <li><a href="index.html">DEEP Framework</a></li>
+      <li><a href="right-room-check.html">Right Room Check</a></li>
+      <li><a href="whats-your-networking-style.html">Networking style quiz</a></li>
+      <li><a href="ripple-style-quiz.html">Ripple Style quiz</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Find me</h4><ul>
+      <li><a href="https://www.linkedin.com/in/rebeccacooper-coach/" target="_blank">LinkedIn</a></li>
+      <li><a href="https://www.youtube.com/@becscooper" target="_blank">YouTube</a></li>
+      <li><a href="mailto:hello@networkyourway.com">hello@networkyourway.com</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Network Your Way</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="privacy.html">Cookies</a></span>
+  </div>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>10));
+const hamburger=document.getElementById('hamburger');
+const mobileMenu=document.getElementById('mobileMenu');
+hamburger.addEventListener('click',()=>mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.remove('open')));
+</script>
+</body>
+</html>
