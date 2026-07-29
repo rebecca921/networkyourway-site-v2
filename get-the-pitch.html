@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- BUILD: v5-minimal-single-goal -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Network Your Way | Get the 3-Tier Pitch</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R5TDQTPB79"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-R5TDQTPB79');
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400&family=DM+Sans:wght@400;500;600;700&display=swap');
+  *{box-sizing:border-box; margin:0; padding:0;}
+  :root{
+    --burgundy:#B85462; --deep:#933F4D; --soft:#DDA8B0;
+    --cream:#F5EAE6; --cream-deep:#E8D8D2; --ink:#1F1418; --ink-soft:#5F4A4F;
+  }
+  body{background:var(--cream); color:var(--ink); font-family:'DM Sans', sans-serif; line-height:1.5;}
+  h1,h2{font-family:'Playfair Display', serif; font-weight:700; color:var(--ink);}
+  .wrap{max-width:480px; margin:0 auto; padding:0 20px;}
+  a{color:inherit;}
+
+  /* Tiny header */
+  .site-header{padding:20px 0; text-align:center;}
+  .site-header .logo{font-family:'Playfair Display', serif; font-weight:700; font-size:1.15rem;}
+
+  /* Hero + form, all in one screen */
+  .hero{padding:8px 0 40px; text-align:center;}
+  .eyebrow{font-size:0.72rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--burgundy); margin-bottom:12px; display:block;}
+  h1{font-size:clamp(1.7rem, 6vw, 2.3rem); line-height:1.18; margin-bottom:14px;}
+  h1 .accent{color:var(--burgundy); font-style:italic;}
+  .sub{font-size:1rem; color:var(--ink-soft); margin-bottom:10px;}
+  .sub strong{color:var(--ink);}
+  .sub-second{margin-top:10px; margin-bottom:26px;}
+
+  .form-card{background:#fff; border-radius:16px; padding:26px 22px; box-shadow:0 12px 30px rgba(31,20,24,0.08); text-align:left;}
+  .ready-line{font-size:0.82rem; font-weight:600; color:var(--burgundy); text-align:center; margin-bottom:16px;}
+  form.signup-form{display:flex; flex-direction:column; gap:12px;}
+  .signup-form input{width:100%; padding:15px 16px; background:var(--cream); border:1px solid var(--cream-deep); border-radius:10px; color:var(--ink); font-family:'DM Sans'; font-size:1rem;}
+  .signup-form input:focus{outline:2px solid var(--burgundy); outline-offset:1px;}
+  .signup-form input::placeholder{color:var(--ink-soft); opacity:0.7;}
+  .btn{display:block; width:100%; padding:16px; text-align:center; background:var(--burgundy); color:var(--cream); font-weight:700; font-size:1.02rem; border:none; border-radius:10px; cursor:pointer; box-shadow:0 4px 14px rgba(184,84,98,0.3); text-decoration:none;}
+  .btn:hover{background:var(--deep);}
+  .btn-ghost{background:transparent; color:var(--ink); border:1.5px solid rgba(31,20,24,0.2); box-shadow:none;}
+  .consent{display:flex; gap:8px; align-items:flex-start; font-size:0.76rem; color:var(--ink-soft); line-height:1.4;}
+  .consent input{width:15px; height:15px; margin-top:2px; flex-shrink:0;}
+  .form-note{font-size:0.72rem; color:var(--ink-soft); text-align:center; margin-top:12px;}
+
+  /* Minimal trust row */
+  .trust-row{display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:20px; font-size:0.76rem; color:var(--ink-soft);}
+  .trust-row span::before{content:"✓ "; color:var(--burgundy); font-weight:700;}
+
+  /* Compact "what's inside" - optional scroll content, kept tiny */
+  .inside{padding:8px 0 40px;}
+  .inside .label{font-size:0.7rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--burgundy); text-align:center; display:block; margin-bottom:14px;}
+  .tier-row{display:flex; flex-direction:column; gap:10px;}
+  .tier-mini{display:flex; align-items:center; gap:12px; background:#fff; border-radius:10px; padding:12px 14px; border:1px solid var(--cream-deep);}
+  .tier-mini .num{font-family:'Playfair Display', serif; font-weight:700; color:var(--burgundy); font-size:1.1rem; width:22px; flex-shrink:0;}
+  .tier-mini .txt strong{font-size:0.9rem; display:block;}
+  .tier-mini .txt span{font-size:0.78rem; color:var(--ink-soft);}
+
+  footer{padding:24px 0 30px; text-align:center; font-size:0.72rem; color:var(--ink-soft);}
+  .foot-links{display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:10px;}
+  .foot-links a{color:var(--ink-soft); text-decoration:underline;}
+
+  .video-section{padding:8px 0 36px;}
+  .video-frame{border:1px solid var(--cream-deep); background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 8px 20px rgba(31,20,24,0.06);}
+  .video-ratio{position:relative; width:100%; padding-top:56.25%; background:linear-gradient(135deg, var(--cream-deep), var(--soft));}
+  .video-ratio .play{position:absolute; inset:0; display:flex; align-items:center; justify-content:center;}
+  .play-circle{width:52px; height:52px; border-radius:50%; border:1.5px solid var(--burgundy); background:#fff; display:flex; align-items:center; justify-content:center;}
+  .play-circle svg{margin-left:2px;}
+  .video-caption{padding:12px 16px; font-size:0.8rem; color:var(--ink-soft); text-align:center;}
+
+  #thanksState{display:none;}
+</style>
+</head>
+<body>
+
+  <header class="site-header"><span class="logo">Network Your Way</span></header>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Free Download</span>
+      <h1>Get in the room. <span class="accent">Make it count.</span></h1>
+      <p class="sub"><strong>Your reluctance is costing you more than you think.</strong></p>
+      <p class="sub sub-second">Three ready-made ways to say what you do, so you show up visible, confident, and unmistakably good at it.</p>
+
+      <div class="form-card">
+        <div id="formState">
+          <p class="ready-line">Free. Instant. Takes less than a minute to read.</p>
+          <form class="signup-form" id="pitchForm" action="https://docs.google.com/forms/d/e/1FAIpQLSdOtYePXT80cXsNHXgKqP20TkpQVHHiCsYm2toxdcLB_xAJeA/formResponse" method="POST" target="hidden_iframe" onsubmit="onPitchFormSubmit()">
+            <input type="text" name="entry.1575296218" placeholder="First name" required>
+            <input type="email" name="entry.805683403" placeholder="Email address" required>
+            <label class="consent"><input type="checkbox" required> I agree to Network Your Way using my details to send me the 3-Tier Pitch and networking tips.</label>
+            <button type="submit" class="btn">Send Me the 3-Tier Pitch, Free and Instant</button>
+          </form>
+          <p class="form-note">No cost. No wait. Straight to your inbox.</p>
+        </div>
+        <div id="thanksState" style="text-align:center;">
+          <h2 style="font-size:1.3rem; margin-bottom:8px;">You're in.</h2>
+          <p class="sub" style="margin-bottom:18px;">Your 3-Tier Pitch is on its way. Check your inbox now.</p>
+
+          <div class="video-frame" style="margin-bottom:18px; text-align:left;">
+            <div class="video-ratio">
+              <div class="play">
+                <div class="play-circle"><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M5 3L17 10L5 17V3Z" fill="#B85462"/></svg></div>
+              </div>
+            </div>
+            <div class="video-caption">While you wait, here's something worth two minutes.</div>
+          </div>
+
+          <p class="sub" style="margin-bottom:14px;">And if you want to see how this works in a real room, join the next free session. No pitch, no pressure, just the system in action.</p>
+          <a href="/workshop.html" class="btn btn-ghost">Find the next session</a>
+        </div>
+      </div>
+
+      <div class="trust-row"><span>20+ years experience</span><span>EMCC coach</span><span>No fluff</span></div>
+    </div>
+  </section>
+
+  <section class="inside">
+    <div class="wrap">
+      <span class="label">What's inside</span>
+      <div class="tier-row">
+        <div class="tier-mini"><span class="num">1</span><div class="txt"><strong>Cocktail Pitch</strong><span>10 seconds, for the passing question</span></div></div>
+        <div class="tier-mini"><span class="num">2</span><div class="txt"><strong>Round Table Pitch</strong><span>30&ndash;60 seconds, for your turn to speak</span></div></div>
+        <div class="tier-mini"><span class="num">3</span><div class="txt"><strong>Deep Dive</strong><span>2&ndash;3 minutes, for when they lean in</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+  <script>
+    function onPitchFormSubmit(){
+      if(typeof gtag !== 'undefined'){
+        gtag('event', 'generate_lead', { event_category: 'lead_magnet', event_label: '3_tier_pitch' });
+      }
+      setTimeout(function(){
+        document.getElementById('formState').style.display = 'none';
+        document.getElementById('thanksState').style.display = 'block';
+      }, 500);
+      return true;
+    }
+  </script>
+
+  <footer>
+    <p>Network Your Way &middot; Get in the room. Make it count. Leave with something.</p>
+    <div class="foot-links">
+      <a href="/privacy.html">Privacy</a>
+    </div>
+  </footer>
+
+</body>
+</html>
