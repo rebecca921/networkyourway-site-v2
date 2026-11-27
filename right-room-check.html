@@ -10,16 +10,16 @@ gtag('js',new Date());gtag('config','G-R5TDQTPB79');
 function trackEvent(a,c,l){if(typeof gtag!=='undefined')gtag('event',a,{event_category:c,event_label:l});}
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Right Room Check — Network Your Way</title>
+<title>The Right Room Check | Network Your Way</title>
 <meta name="description" content="Four quick questions to run before you say yes to any networking event, so you stop wasting hours in the wrong rooms. A free framework from Becs Cooper at Network Your Way.">
 <link rel="canonical" href="https://networkyourway.com/right-room-check.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="The Right Room Check — Network Your Way">
+<meta property="og:title" content="The Right Room Check | Network Your Way">
 <meta property="og:description" content="Four quick questions to run before you say yes to any networking event, so you stop wasting hours in the wrong rooms. A free framework from Becs Cooper at Network Your Way.">
 <meta property="og:url" content="https://networkyourway.com/right-room-check.html">
 <meta property="og:site_name" content="Network Your Way">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Right Room Check — Network Your Way">
+<meta name="twitter:title" content="The Right Room Check | Network Your Way">
 <meta name="twitter:description" content="Four quick questions to run before you say yes to any networking event, so you stop wasting hours in the wrong rooms. A free framework from Becs Cooper at Network Your Way.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -135,8 +135,7 @@ a{color:inherit;text-decoration:none}
   <div class="gate-box">
     <div class="gate-icon">🔒</div>
     <h2>The Right Room<br><em>Framework.</em></h2>
-    <p>Drop your email and I'll send you the one-page PDF version straight to your inbox — yours to keep, print, and use before every event.</p>
-    <!-- TO CONNECT TO CONVERTKIT: Replace this form with your ConvertKit embed code -->
+    <p>Add your email to unlock the four questions and download the one-page PDF. Yours to keep, print and use before every event.</p>
     <form class="gate-form" onsubmit="unlockPage(event)">
       <input type="text" placeholder="First name" name="first_name">
       <input type="email" placeholder="you@yourwork.com" name="email" required>
@@ -185,7 +184,7 @@ a{color:inherit;text-decoration:none}
         <div class="q-title">People</div>
         <div class="q-desc">Will there be people you actually want to meet or learn from?</div>
         <div class="q-divider"></div>
-        <div class="q-prompt">Who's in the room — and do they matter to where you're going?</div>
+        <div class="q-prompt">Who's in the room, and do they matter to where you're going?</div>
       </div>
       <div class="q-card">
         <span class="q-icon">🎯</span>
@@ -199,7 +198,7 @@ a{color:inherit;text-decoration:none}
         <span class="q-icon">⚡</span>
         <div class="q-label">Question 3</div>
         <div class="q-title">Energy</div>
-        <div class="q-desc">Will this room fill your tank or drain it? Format, crowd size, duration — it all counts.</div>
+        <div class="q-desc">Will this room fill your tank or drain it? Format, crowd size and length all count.</div>
         <div class="q-divider"></div>
         <div class="q-prompt">How will you feel on the drive home?</div>
       </div>
@@ -207,7 +206,7 @@ a{color:inherit;text-decoration:none}
         <span class="q-icon">💰</span>
         <div class="q-label">Question 4</div>
         <div class="q-title">Return</div>
-        <div class="q-desc">Is this worth the time, the cost, and the recovery? Most events are cheap — your energy isn't.</div>
+        <div class="q-desc">Is this worth the time, the cost, and the recovery? Most events are cheap. Your energy isn't.</div>
         <div class="q-divider"></div>
         <div class="q-prompt">What does a good outcome actually look like?</div>
       </div>
@@ -240,9 +239,9 @@ function unlockPage(e){
 }
 
 function downloadPDF(){
-  // TO CONNECT: Replace this with a link to your actual PDF file
-  // e.g. window.location = 'right-room-framework.pdf';
-  alert('PDF download — connect your file here when ready.');
+  if(typeof gtag !== 'undefined'){ gtag('event','file_download',{event_category:'lead_magnet',event_label:'right_room_framework'}); }
+  var a=document.createElement('a'); a.href='right-room-framework.pdf'; a.download='Right-Room-Framework-Network-Your-Way.pdf';
+  document.body.appendChild(a); a.click(); a.remove();
 }
 </script>
 
